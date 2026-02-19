@@ -1,0 +1,25 @@
+# Umbrales de alerta por nivel (VADER compound score: -1 a 1)
+vader:
+  positive_threshold: 0.05
+  negative_threshold: -0.05
+  strong_negative: -0.5
+
+alert_levels:
+  early_warning:
+    min_mentions_24h: 1
+    max_mentions_24h: 3
+    sentiment_range: [-0.3, -0.05]
+    action: log_only
+
+  suspicious_pattern:
+    min_mentions_24h: 5
+    min_mentions_72h: 10
+    sentiment_max: -0.5
+    concentration_window_hours: 12
+    action: notify_team
+
+  potential_crisis:
+    velocity_zscore_threshold: 2.0
+    emotions: [ira, miedo]
+    regulators_mentioned: true
+    action: immediate_alert

@@ -1,0 +1,49 @@
+{
+  "formal_fraud": [
+    "extorsión",
+    "estafa",
+    "fraude",
+    "chantaje",
+    "coacción",
+    "denuncia",
+    "reclamo",
+    "siniestro"
+  ],
+  "colloquial_ar": [
+    "chamuyo",
+    "timbo",
+    "timbolear",
+    "garca",
+    "trucho",
+    "chanta",
+    "vivo",
+    "chorro"
+  ],
+  "insurance_context": [
+    "seguro",
+    "aseguradora",
+    "póliza",
+    "indemnización",
+    "siniestro",
+    "cobertura",
+    "productor"
+  ],
+  "search_queries": [
+    "(extorsión OR chantaje OR amenaza) AND (seguro OR aseguradora)",
+    "estafa AND seguro",
+    "fraude AND aseguradora",
+    "Sancor AND (problema OR reclamo OR denuncia)",
+    "La Caja AND (reclamo OR denuncia)",
+    "Mapfre AND (reclamo OR problema)"
+  ],
+  "insurers": [
+    "Sancor",
+    "La Caja",
+    "Federación Patronal",
+    "Mapfre",
+    "Zurich",
+    "Allianz",
+    "Galeno",
+    "OSDE"
+  ]
+}

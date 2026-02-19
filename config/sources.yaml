@@ -1,0 +1,21 @@
+# Fuentes de datos y parámetros de scraping
+reddit:
+  tool: scrapi_reddit
+  delay_seconds: 3
+  max_results_per_query: 1000
+  include_comments: true
+  subreddits:
+    - argentina
+    - merval
+  time_filter: day
+  sort: new
+
+twitter:
+  enabled: false  # Baja viabilidad 2026; habilitar solo con infraestructura dedicada
+  tool: null
+  delay_seconds: 5
+
+storage:
+  raw_retention_days: 90
+  processed_retention_years: 2
+  partition: year/month/day
